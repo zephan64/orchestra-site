@@ -12,6 +12,7 @@ At the heart of the concert is **The Frederic and Susan Winthrop Young Artist Aw
 
 
 Alongside these promising young artists, select soloists from the Orchestra showcase the depth, excellence, and passion of our present musicians as they perform world premieres by the Orchestra's composers. Together, they embody the powerful connections between generations:  established artists who mentor, encourage, and nurture emerging talent, and young musicians whose fresh energy and unique perspectives inspire us all."
+registrationLink: "https://www.eventbrite.com/e/roots-and-wings-tickets-2006654588893"
 draft: false
 ---
 
